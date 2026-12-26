@@ -48,9 +48,9 @@ export const BRAND = {
   instagramHandle: '@teras_barber_',
   instagramUrl: 'https://www.instagram.com/teras_barber_/',
   locationAddress:
-    "Perumahan Arunica Hartacu, Jalan ke,ne madinging, Blok I No.30, Je'nemadinging, Kec. Pattallassang, Kabupaten Gowa, Sulawesi Selatan 92171, Indonesia",
+    'Perumahan BTN Papan Lestari, Kec. Bontoa, Kabupaten Maros, Sulawesi Selatan',
   locationMapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    "Perumahan Arunica Hartacu, Je'nemadinging, Kec. Pattallassang, Kabupaten Gowa, Sulawesi Selatan 92171, Indonesia"
+    'Perumahan BTN Papan Lestari, Kec. Bontoa, Kabupaten Maros, Sulawesi Selatan'
   )}`,
   copyrightYear: 2026,
   assets: {

@@ -138,7 +138,7 @@ export function ContactSection() {
                   </a>
                   <a
                     href={buildWhatsAppUrl(
-                      'Halo Teras Barbershop, saya ingin menanyakan patokan lokasi barbershop di Perumahan Arunica Hartacu.'
+                      'Halo Teras Barbershop, saya ingin menanyakan patokan lokasi barbershop di Perumahan BTN Papan Lestari.'
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
