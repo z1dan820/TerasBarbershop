@@ -6,7 +6,7 @@ export function AboutSection() {
     <section
       id="tentang"
       aria-labelledby="tentang-judul"
-      className="w-full border-b border-black/8 bg-[#E4E3E0]"
+      className="w-full border-b border-black/10 bg-white"
     >
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 px-4 py-20 sm:px-6 sm:py-24 lg:grid-cols-12 lg:items-end lg:gap-16 lg:px-10 lg:py-28">
         {/* Kolom Kiri: Label & Judul Utama */}

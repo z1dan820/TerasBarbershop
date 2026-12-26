@@ -59,7 +59,7 @@ export const BRAND = {
   defaultBookingMessage:
     'Halo Teras Barbershop, saya ingin bertanya dan melakukan booking untuk potong rambut.',
   heroBookingMessage:
-    'Halo Teras Barbershop, saya ingin booking potong rambut (Haircut Rp 25.000). Mohon info jadwal yang tersedia.',
+    'Halo Teras Barbershop, saya ingin booking potong rambut (Haircut Rp 35.000). Mohon info jadwal yang tersedia.',
 };
 
 export function buildWhatsAppUrl(message: string = BRAND.defaultBookingMessage): string {
@@ -82,9 +82,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     subtitle: 'Gradasi samping bersih · Bagian atas bertekstur',
     description:
       'Gradasi halus di area samping dan sekitar telinga dengan volume atas yang ditata natural sehingga tampak bersih dari berbagai sudut.',
-    image: '/assets/aistudio/IMG_20261226_185608_123_1058a7f8.jpg',
-    alt: 'Hasil potong rambut pria gaya Mid Fade dengan bagian atas bertekstur rapi tampak samping kiri di Teras Barbershop',
-    objectPosition: '58% 62%',
+    image: '/src/assets/images/mid_fade_studio_1798297793531.jpg',
+    alt: 'Hasil potong rambut pria gaya Mid Fade dengan bagian atas bertekstur rapi latar studio putih di Teras Barbershop',
+    objectPosition: '50% 82%',
     whatsappMessage:
       'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Mid Fade" (Foto 01).',
   },
@@ -95,9 +95,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     subtitle: 'Volume atas dinamis · Kontur samping tegas',
     description:
       'Potongan samping tipis rapi dipadukan tekstur rambut atas yang lebih ekspresif untuk tampilan segar, santai, dan tetap proporsional.',
-    image: '/assets/aistudio/IMG_20261226_185603_532_d3b13883.jpg',
-    alt: 'Hasil potong rambut pria gaya Fade Bertekstur Modern dengan gradasi samping halus dan volume atas dinamis di Teras Barbershop',
-    objectPosition: '66% 58%',
+    image: '/src/assets/images/textured_fade_studio_1798297795569.jpg',
+    alt: 'Hasil potong rambut pria gaya Fade Bertekstur Modern dengan gradasi samping halus latar studio putih di Teras Barbershop',
+    objectPosition: '56% 78%',
     whatsappMessage:
       'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Fade Bertekstur Modern" (Foto 02).',
   },
@@ -108,9 +108,9 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     subtitle: 'Garis pelipis tajam · Siluet pendek bersih',
     description:
       'Siluet pendek yang rapi dengan garis pelipis tegas dan gradasi mulus melingkari belakang telinga, ideal untuk penampilan rapi setiap hari.',
-    image: '/assets/aistudio/IMG_20261226_185606_021_0e1a137b.jpg',
-    alt: 'Hasil potong rambut pria gaya Burst Fade dengan garis pelipis tajam tampak samping kanan di Teras Barbershop',
-    objectPosition: '56% 62%',
+    image: '/src/assets/images/burst_fade_studio_1798297795553.jpg',
+    alt: 'Hasil potong rambut pria gaya Burst Fade dengan garis pelipis tajam latar studio putih di Teras Barbershop',
+    objectPosition: '50% 44%',
     whatsappMessage:
       'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Burst Fade" (Foto 03).',
   },
@@ -123,7 +123,7 @@ export const PILLAR_ITEMS: PillarItem[] = [
     description: 'Detail potongan dan gradasi yang diperhatikan.',
     image: PORTFOLIO_ITEMS[0].image,
     alt: 'Detail presisi potongan rambut Teras Barbershop',
-    objectPosition: '56% 60%',
+    objectPosition: '50% 72%',
     portfolioIndex: 0,
   },
   {
@@ -132,7 +132,7 @@ export const PILLAR_ITEMS: PillarItem[] = [
     description: 'Gaya yang menyesuaikan bentuk dan karakter.',
     image: PORTFOLIO_ITEMS[1].image,
     alt: 'Variasi gaya rambut pria modern Teras Barbershop',
-    objectPosition: '66% 56%',
+    objectPosition: '58% 66%',
     portfolioIndex: 1,
   },
   {
@@ -141,7 +141,7 @@ export const PILLAR_ITEMS: PillarItem[] = [
     description: 'Tampilan lebih rapi dan siap menghadapi hari.',
     image: PORTFOLIO_ITEMS[2].image,
     alt: 'Hasil potong rapi yang meningkatkan rasa percaya diri di Teras Barbershop',
-    objectPosition: '56% 60%',
+    objectPosition: '50% 42%',
     portfolioIndex: 2,
   },
 ];
@@ -149,7 +149,7 @@ export const PILLAR_ITEMS: PillarItem[] = [
 export const PRIMARY_SERVICE: ServiceItem = {
   id: 'haircut',
   name: 'Haircut',
-  priceDisplay: 'Rp 25.000',
+  priceDisplay: 'Rp 35.000',
   guaranteeLabel: 'Garansi 2 Hari',
   summary:
     'Layanan potong rambut pria yang mengutamakan kerapian, kesesuaian bentuk kepala, dan detail gradasi bersih dengan harga yang transparan.',
@@ -160,5 +160,5 @@ export const PRIMARY_SERVICE: ServiceItem = {
     'Tarif transparan tanpa biaya tersembunyi.',
   ],
   whatsappMessage:
-    'Halo Teras Barbershop, saya ingin booking layanan Haircut Rp 25.000 (Garansi 2 Hari). Apakah tersedia jadwal hari ini?',
+    'Halo Teras Barbershop, saya ingin booking layanan Haircut Rp 35.000 (Garansi 2 Hari). Apakah tersedia jadwal hari ini?',
 };

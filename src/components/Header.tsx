@@ -117,7 +117,7 @@ export function Header({ activeSection }: HeaderProps) {
               aria-label={mobileMenuOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi'}
               aria-expanded={mobileMenuOpen}
               aria-controls="menu-mobile"
-              className="inline-flex h-10 w-10 items-center justify-center text-[#111111] transition-colors hover:bg-[#F2F2F0] lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center text-[#111111] transition-colors hover:bg-black/5 lg:hidden"
             >
               {mobileMenuOpen ? (
                 <X className="h-5 w-5" strokeWidth={2} />

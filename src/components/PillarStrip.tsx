@@ -20,12 +20,11 @@ export function PillarStrip({ onSelectPortfolio }: PillarStripProps) {
             onClick={() => onSelectPortfolio(pillar.portfolioIndex)}
             className="group flex items-center gap-5 px-6 py-7 text-left transition-colors duration-200 hover:bg-[#1B1B1B] sm:px-8 lg:gap-6 lg:px-10 lg:py-9"
           >
-            <div className="h-24 w-24 shrink-0 overflow-hidden bg-[#222222] sm:h-28 sm:w-28">
+            <div className="h-24 w-24 shrink-0 overflow-hidden bg-white sm:h-28 sm:w-28">
               <SafeImage
                 src={pillar.image}
                 alt={pillar.alt}
                 objectPosition={pillar.objectPosition}
-                fallbackDark
                 fallbackLabel={pillar.title}
                 className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
               />

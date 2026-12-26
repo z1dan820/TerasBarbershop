@@ -1,14 +1,15 @@
 import { ArrowRight } from 'lucide-react';
 import { BRAND, PRIMARY_SERVICE, buildWhatsAppUrl } from '../data/brandConfig';
+import { SafeImage } from './SafeImage';
 
 export function Hero() {
   return (
     <section
       id="beranda"
       aria-label="Kampanye utama Teras Barbershop"
-      className="relative overflow-hidden bg-[#EBEAE7]"
+      className="relative overflow-hidden bg-white"
     >
-      <div className="relative mx-auto flex min-h-[500px] max-w-[1440px] flex-col justify-between px-4 py-10 sm:min-h-[580px] sm:px-6 sm:py-12 lg:min-h-[660px] lg:px-10 lg:py-14">
+      <div className="relative mx-auto flex min-h-[500px] max-w-[1440px] flex-col justify-between px-4 py-10 sm:min-h-[560px] sm:px-6 sm:py-12 lg:min-h-[640px] lg:px-10 lg:py-14">
         {/* Baris Label Atas Editorial */}
         <div className="flex items-start justify-between gap-6">
           <div className="animate-fade-up max-w-[260px]">
@@ -32,29 +33,30 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Komposisi Tengah: Tipografi Oversized TERAS Tanpa Foto */}
-        <div className="animate-fade-up my-10 border-y border-black/15 py-6 sm:my-12 sm:py-10 lg:py-12">
-          <h1
-            className="w-full select-none text-center font-display text-[23vw] font-black leading-[0.86] tracking-[-0.045em] text-[#0E0E0E] sm:text-[21vw] lg:text-[220px] xl:text-[260px]"
-            aria-label={`${BRAND.name} — ${BRAND.tagline}`}
-          >
-            {BRAND.shortWordmark}
+        {/* Komposisi Tengah: Logo Resmi TERAS BARBERSHOP */}
+        <div className="animate-fade-up my-10 flex flex-col items-center justify-center border-y border-black/12 py-10 sm:my-12 sm:py-14 lg:py-16">
+          <h1 className="sr-only">
+            {BRAND.name} — {BRAND.tagline}
           </h1>
 
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] font-semibold tracking-[0.22em] text-[#525252] uppercase sm:mt-7 sm:text-xs">
-            <span className="text-[#111111]">{BRAND.name}</span>
-            <span aria-hidden="true">·</span>
-            <span>{BRAND.tagline}</span>
-            <span className="hidden sm:inline" aria-hidden="true">
-              ·
-            </span>
-            <span className="hidden sm:inline tabular-nums">
-              {PRIMARY_SERVICE.priceDisplay} · {PRIMARY_SERVICE.guaranteeLabel}
-            </span>
+          <div className="relative aspect-[2.6/1] w-full max-w-[320px] overflow-hidden sm:max-w-[460px] lg:max-w-[600px] xl:max-w-[680px]">
+            <SafeImage
+              src={BRAND.assets.logo}
+              alt={`Logo resmi ${BRAND.name} — ${BRAND.tagline}`}
+              loading="eager"
+              decoding="sync"
+              className="h-full w-full object-cover object-center mix-blend-multiply"
+              fallbackLabel={BRAND.name}
+            />
           </div>
+
+          <p className="mt-5 text-center text-[11px] font-semibold tracking-[0.2em] text-[#525252] uppercase tabular-nums sm:mt-7 sm:text-xs">
+            {PRIMARY_SERVICE.name} {PRIMARY_SERVICE.priceDisplay} ·{' '}
+            {PRIMARY_SERVICE.guaranteeLabel}
+          </p>
         </div>
 
-        {/* Baris Bawah: Deskripsi, CTA Utama & Info Harga Mobile */}
+        {/* Baris Bawah: Deskripsi, CTA Utama & Info Harga */}
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div className="max-w-md">
             <p className="text-[14px] leading-relaxed text-[#111111]/80 sm:text-[15px]">

@@ -1,6 +1,6 @@
 {
   "name": "Teras Barbershop",
-  "description": "Website resmi Teras Barbershop — Solusi Jadi Ganteng. Layanan potong rambut pria rapi Rp 25.000 dengan garansi 2 hari. Buka setiap hari pukul 09:00 – 22:00.",
+  "description": "Website resmi Teras Barbershop — Solusi Jadi Ganteng. Layanan potong rambut pria rapi Rp 35.000 dengan garansi 2 hari. Buka setiap hari pukul 09:00 – 22:00.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

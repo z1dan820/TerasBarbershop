@@ -46,7 +46,7 @@ export function PortfolioSection({ onOpenLightbox }: PortfolioSectionProps) {
                 type="button"
                 onClick={() => onOpenLightbox(idx)}
                 aria-label={`Perbesar foto ${item.title}`}
-                className="relative aspect-square w-full overflow-hidden bg-[#F2F2F0] text-left focus-visible:outline-2 focus-visible:outline-[#111111]"
+                className="relative aspect-square w-full overflow-hidden border border-black/8 bg-white text-left focus-visible:outline-2 focus-visible:outline-[#111111]"
               >
                 <SafeImage
                   src={item.image}

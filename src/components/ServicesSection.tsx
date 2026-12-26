@@ -6,7 +6,7 @@ export function ServicesSection() {
     <section
       id="layanan"
       aria-labelledby="layanan-judul"
-      className="border-t border-black/8 bg-[#F2F2F0] py-20 sm:py-24 lg:py-28"
+      className="border-t border-black/10 bg-white py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
         {/* Header Bagian */}

@@ -6,9 +6,9 @@
   --color-ink-soft: #262626;
   --color-ink-muted: #525252;
   --color-canvas: #FFFFFF;
-  --color-canvas-hero: #EBEAE7;
-  --color-canvas-alt: #F2F2F0;
-  --color-canvas-split: #D4D4D1;
+  --color-canvas-hero: #FFFFFF;
+  --color-canvas-alt: #FFFFFF;
+  --color-canvas-split: #FFFFFF;
   --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
   --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
 }

@@ -69,13 +69,12 @@ export function LightboxModal({
         </button>
 
         {/* Area Foto Utuh (tanpa crop) */}
-        <div className="relative flex items-center justify-center bg-[#141414] lg:col-span-7">
+        <div className="relative flex items-center justify-center border-b border-black/10 bg-white lg:col-span-7 lg:border-r lg:border-b-0">
           <div className="flex h-[52vh] w-full items-center justify-center p-4 sm:h-[62vh] lg:h-[72vh] lg:p-6">
             <SafeImage
               src={item.image}
               alt={item.alt}
               loading="eager"
-              fallbackDark
               fallbackLabel={item.title}
               className="max-h-full max-w-full object-contain"
             />
@@ -86,7 +85,7 @@ export function LightboxModal({
             type="button"
             onClick={handlePrev}
             aria-label="Foto sebelumnya"
-            className="absolute left-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center bg-white/95 text-[#111111] transition-colors hover:bg-[#111111] hover:text-white"
+            className="absolute left-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center bg-[#111111]/90 text-white transition-colors hover:bg-[#333333]"
           >
             <ChevronLeft className="h-5 w-5" strokeWidth={2} />
           </button>
@@ -94,7 +93,7 @@ export function LightboxModal({
             type="button"
             onClick={handleNext}
             aria-label="Foto berikutnya"
-            className="absolute right-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center bg-white/95 text-[#111111] transition-colors hover:bg-[#111111] hover:text-white lg:right-3"
+            className="absolute right-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center bg-[#111111]/90 text-white transition-colors hover:bg-[#333333]"
           >
             <ChevronRight className="h-5 w-5" strokeWidth={2} />
           </button>
