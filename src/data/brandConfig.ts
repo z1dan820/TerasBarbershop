@@ -76,17 +76,17 @@ export const NAV_ITEMS: NavItem[] = [
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
-    id: 'low-taper-textured-crop',
+    id: 'mid-fade',
     index: '01',
-    title: 'Taper Fade Tekstur Rapi',
+    title: 'Mid Fade',
     subtitle: 'Gradasi samping bersih · Bagian atas bertekstur',
     description:
       'Gradasi halus di area samping dan sekitar telinga dengan volume atas yang ditata natural sehingga tampak bersih dari berbagai sudut.',
     image: '/assets/aistudio/IMG_20261226_185608_123_1058a7f8.jpg',
-    alt: 'Hasil potong rambut pria gaya Taper Fade dengan bagian atas bertekstur rapi tampak samping kiri di Teras Barbershop',
+    alt: 'Hasil potong rambut pria gaya Mid Fade dengan bagian atas bertekstur rapi tampak samping kiri di Teras Barbershop',
     objectPosition: '58% 62%',
     whatsappMessage:
-      'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Taper Fade Tekstur Rapi" (Foto 01).',
+      'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Mid Fade" (Foto 01).',
   },
   {
     id: 'textured-messy-fade',
@@ -102,17 +102,17 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Fade Bertekstur Modern" (Foto 02).',
   },
   {
-    id: 'mid-taper-lineup',
+    id: 'burst-fade',
     index: '03',
-    title: 'Mid Taper Line-Up',
+    title: 'Burst Fade',
     subtitle: 'Garis pelipis tajam · Siluet pendek bersih',
     description:
-      'Siluet pendek yang rapi dengan garis pelipis tegas dan gradasi mulus di belakang telinga, ideal untuk penampilan rapi setiap hari.',
+      'Siluet pendek yang rapi dengan garis pelipis tegas dan gradasi mulus melingkari belakang telinga, ideal untuk penampilan rapi setiap hari.',
     image: '/assets/aistudio/IMG_20261226_185606_021_0e1a137b.jpg',
-    alt: 'Hasil potong rambut pria gaya Mid Taper Line-Up dengan garis pelipis tajam tampak samping kanan di Teras Barbershop',
+    alt: 'Hasil potong rambut pria gaya Burst Fade dengan garis pelipis tajam tampak samping kanan di Teras Barbershop',
     objectPosition: '56% 62%',
     whatsappMessage:
-      'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Mid Taper Line-Up" (Foto 03).',
+      'Halo Teras Barbershop, saya ingin booking potong rambut dengan referensi gaya "Burst Fade" (Foto 03).',
   },
 ];
 
